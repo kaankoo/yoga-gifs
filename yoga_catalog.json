@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "pose_1",
+    "english_name": "Boat",
+    "sanskrit_name": "Nāvāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483071/yoga-api/1_txmirf.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483071/yoga-api/1_txmirf.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the abdomen, hip flexors, and spine.  Stimulates the kidneys, thyroid and prostate glands, and intestines.  Helps relieve stress.  Improves digestion."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_3",
+    "english_name": "Bow",
+    "sanskrit_name": "Dhanurāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483072/yoga-api/3_aa0fgk.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483072/yoga-api/3_aa0fgk.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the entire front of the body, ankles, thighs and groins, abdomen and chest, and throat, and deep hip flexors (psoas).  Strengthens the back muscles.  Improves posture.  Stimulates the organs of the abdomen and neck."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_4",
+    "english_name": "Bridge",
+    "sanskrit_name": "Setu Bandha Sarvāṅgāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483074/yoga-api/4_qq6nxw.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483074/yoga-api/4_qq6nxw.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the chest, neck, and spine.  Stimulates abdominal organs, lungs, and thyroids.  Rejuvenates tired legs.  Improves digestion.  Helps relieve the symptoms of menopause.  Relieves menstrual discomfort when done supported.  Reduces anxiety, fatigue, backache, headache, and insomnia.  Therapeutic for asthma, high blood pressure, osteoporosis, and sinusitis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_5",
+    "english_name": "Butterfly",
+    "sanskrit_name": "Baddha Koṇāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483074/yoga-api/5_i64gif.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483074/yoga-api/5_i64gif.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Opens the hips and groins.  Stretches the shoulders, rib cage and back.  Stimulates the abdominal organs, lungs and heart."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_6",
+    "english_name": "Camel",
+    "sanskrit_name": "Uṣṭrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483075/yoga-api/6_ri1w0e.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483075/yoga-api/6_ri1w0e.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the entire front of the body, the ankles, thighs and groins, abdomen and chest, and throat.  Stretches the deep hip flexors (psoas).  Strengthens back muscles.  Improves posture.  Stimulates the organs of the abdomen and neck."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_7",
+    "english_name": "Cat",
+    "sanskrit_name": "Marjaryāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483075/yoga-api/7_a6aspg.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483075/yoga-api/7_a6aspg.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Relieves the spine and neck. Energizes the body."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_9",
+    "english_name": "Chair",
+    "sanskrit_name": "Utkaṭāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483078/yoga-api/9_ewvoun.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483078/yoga-api/9_ewvoun.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the ankles, thighs, calves, and spine.  Stretches shoulders and chest.  Stimulates the abdominal organs, diaphragm, and heart.  Reduces flat feet.  Energizes the entire body."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_10",
+    "english_name": "Child's Pose",
+    "sanskrit_name": "Balāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483079/yoga-api/10_wzpo85.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483079/yoga-api/10_wzpo85.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Gently stretches the hips, thighs, and ankles.  Calms the brain and helps relieve stress and fatigue.  Relieves back and neck pain when done with head and torso supported."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_11",
+    "english_name": "Corpse",
+    "sanskrit_name": "Śavāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483078/yoga-api/11_dczyrp.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483078/yoga-api/11_dczyrp.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Relaxes the body.  Reduces headache, fatigue, and insomnia.  Helps to lower blood pressure."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_8",
+    "english_name": "Cow",
+    "sanskrit_name": "Bitilāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483077/yoga-api/8_wi10sn.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483077/yoga-api/8_wi10sn.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Removes fatigue.  Improves breathing and the circulation of blood to the brain.  Rejuvenates the entire body."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_12",
+    "english_name": "Crescent Lunge",
+    "sanskrit_name": "Ashta Chandrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483080/yoga-api/12_pv4p1z.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483080/yoga-api/12_pv4p1z.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the rib cage, arms and torso.  Tones the oblique muscles."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_39",
+    "english_name": "Crescent Moon",
+    "sanskrit_name": "Ashta Chandrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483095/yoga-api/39_hqj0sa.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483095/yoga-api/39_hqj0sa.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the rib cage, arms and torso.  Tones the oblique muscles."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_13",
+    "english_name": "Crow",
+    "sanskrit_name": "Bakāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483083/yoga-api/13_hdjxuz.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483083/yoga-api/13_hdjxuz.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens arms and wrists.  Stretches the upper back.  Strengthens the abdominal muscles.  Opens the groin.  Tones the abdominal organs."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_14",
+    "english_name": "Dolphin",
+    "sanskrit_name": "Pīñcha Mayūrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483080/yoga-api/14_k9lr9a.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483080/yoga-api/14_k9lr9a.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression. Energizes the body. Stretches the shoulders, hamstrings, calves, arches, and hands. Strengthens the arms and legs. Helps relieve the symptoms of menopause. Relieves menstrual discomfort when done with the head supported. Helps prevent osteoporosis. Improves digestion. Relieves headache, insomnia, back pain, and fatigue. Therapeutic for high blood pressure, asthma, flat feet, sciatica, and sinusitis. Warms up the ankles and the toes."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_15",
+    "english_name": "Downward-Facing Dog",
+    "sanskrit_name": "Parivṛtta Adho Mukha Śvānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483081/yoga-api/15_vkviqn.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483081/yoga-api/15_vkviqn.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Energizes the body.  Stretches the shoulders, neck, hamstrings, calves, arches, and hands.  Strengthens the arms and legs.  Helps relieve the symptoms of menopause.  Relieves menstrual discomfort when done with the head supported.  Helps prevent osteoporosis.  Improves digestion.  Relieves headache, insomnia, back pain, and fatigue.  Therapeutic for high blood pressure, asthma, flat feet, sciatica, and sinusitis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_16",
+    "english_name": "Eagle",
+    "sanskrit_name": "Garuḍāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483081/yoga-api/16_g7ueht.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483081/yoga-api/16_g7ueht.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens and stretches the ankles and calves.  Stretches the thighs, hips, shoulders, and upper back.  Improves concentration.  Improves sense of balance."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_17",
+    "english_name": "Extended Hand to Toe",
+    "sanskrit_name": "Utthita Hasta Pādāṅguṣṭhāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483084/yoga-api/17_l9joyu.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483084/yoga-api/17_l9joyu.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Opens the hips and groins.  Stretches the hamstrings, IT bands and legs.  Improves balance."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_18",
+    "english_name": "Extended Side Angle",
+    "sanskrit_name": "Utthita Pārśvakoṇāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483083/yoga-api/18_aqufak.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483083/yoga-api/18_aqufak.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens and stretches the legs, knees, and ankles.  Stretches the groin, spine, waist, chest, lungs, and shoulders. Stimulates abdominal organs. Increases stamina."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_19",
+    "english_name": "Forearm Stand",
+    "sanskrit_name": "Pīñcha Mayūrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483084/yoga-api/19_jadqwc.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483084/yoga-api/19_jadqwc.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens arms and shoulders.  Improves focus and balance.  Stretches the upper and lower back.  Strengthens the abdominal muscles.  Tones the abdominal area."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_20",
+    "english_name": "Forward Bend with Shoulder Opener",
+    "sanskrit_name": "Uttānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/20_uogrfq.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/20_uogrfq.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Stimulates the liver and kidneys.  Stretches the hamstrings, calves, and hips.  Strengthens the thighs and knees.  Improves digestion.  Helps relieve the symptoms of menopause.  Reduces fatigue and anxiety.  Relieves headache and insomnia.  Relieves headache and insomnia.  Opens the shoulders."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_37",
+    "english_name": "Garland Pose",
+    "sanskrit_name": "Mālāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/37_moh7ii.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/37_moh7ii.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the ankles, groins and back torso.  Tones the belly."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_2",
+    "english_name": "Half Boat",
+    "sanskrit_name": "Ardha Nāvāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483073/yoga-api/2_ozh7sv.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483073/yoga-api/2_ozh7sv.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the abdomen, hip flexors and spine.  Stimulates the kidneys, thyroid, prostate glands and intestines.  Helps relieve stress.  Improves digestion."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_32",
+    "english_name": "Half Lord of the Fishes",
+    "sanskrit_name": "Ardhā Matsyendrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/32_hafoa0.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/32_hafoa0.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the shoulders, the chest, the thighs, the groins, and the abdomen.  Strengthens the legs and the ankles.  Improves balance."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_21",
+    "english_name": "Half-Moon",
+    "sanskrit_name": "Ardha Chandrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/21_etedlp.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/21_etedlp.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the abdomen, ankles, thighs, buttocks and spine.  Stretches the groins, hamstrings, calves, shoulders, chest and spine.  Improves coordination and sense of balance.  Helps relieve stress.  Improves digestion."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_22",
+    "english_name": "Handstand",
+    "sanskrit_name": "Adho Mukha Vṛkṣāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/22_ojzmr8.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483085/yoga-api/22_ojzmr8.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the shoulders, arms and wrists.  Stretches the belly.  Improves sense of balance.  Calms the brain and helps relieve stress and mild depression."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_25",
+    "english_name": "King Pigeon",
+    "sanskrit_name": "Eka Pāda Rājakapotāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483087/yoga-api/25_rssro9.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483087/yoga-api/25_rssro9.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the thighs, groins (psoas), abdomen, chest, shoulders and neck.  Stimulates the abdominal organs.  Opens the shoulders and chest."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_31",
+    "english_name": "Lotus",
+    "sanskrit_name": "Padmāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/31_ozseum.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/31_ozseum.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Opens the hips, groin and stretches the knees, ankles and thighs.  Strengthens the back and calms the mind, reduces stress and anxiety.  Improves circulation and blood flow in the pelvis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_23",
+    "english_name": "Low Lunge",
+    "sanskrit_name": "Aṅjaneyāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483086/yoga-api/23_k2jccj.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483086/yoga-api/23_k2jccj.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the chest, lungs, neck, belly and groin (psoas).  Strengthens the shoulders, arms and back muscles.  Strengthens and stretches the thighs, calves and ankles."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_24",
+    "english_name": "Pigeon",
+    "sanskrit_name": "Supta Kapotāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/24_ulgsjo.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/24_ulgsjo.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the hamstrings and quads.  If the elbow is used to push the thigh, it opens the hips as well."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_26",
+    "english_name": "Plank",
+    "sanskrit_name": "Phalakāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/26_mxkzlo.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/26_mxkzlo.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the arms, wrists, and spine.  Tones the abdomen."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_27",
+    "english_name": "Plow",
+    "sanskrit_name": "Halāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/27_m4yux9.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483088/yoga-api/27_m4yux9.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain.  Stimulates the abdominal organs and the thyroid glands.  Stretches the shoulders and spine.  Helps relieve the symptoms of menopause.  Reduces stress and fatigue.  Therapeutic for backache, headache, infertility, insomnia,  and sinusitis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_28",
+    "english_name": "Pyramid",
+    "sanskrit_name": "Pārśvottānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483089/yoga-api/28_uu58tt.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483089/yoga-api/28_uu58tt.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain.  Stretches the spine, the shoulders, the hips and the hamstrings.  Strengthens the legs.  Stimulates the abdominal organs.  Improves posture and sense of balance.  Improves digestion."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_29",
+    "english_name": "Reverse Warrior",
+    "sanskrit_name": "Pārśva Vīrabhadrāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483089/yoga-api/29_ww7bot.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483089/yoga-api/29_ww7bot.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens and stretches the legs, knees, and ankles.  Stretches the groin, spine, waist, chest, lungs, and shoulders.  Stimulates abdominal organs.  Increases stamina.  Relieves backaches, especially through second trimester of pregnancy.  Therapeutic for carpal tunnel syndrome, flat feet, infertility, osteoporosis, and sciatica."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_30",
+    "english_name": "Seated Forward Bend",
+    "sanskrit_name": "Paśchimottānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/30_gumpl3.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/30_gumpl3.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Stretches the spine, shoulders and hamstrings.  Stimulates the liver, kidneys, ovaries and uterus.  Improves digestion.  Helps relieve the symptoms of menopause and menstrual discomfort.  Soothes headache and anxiety.  Reduces fatigue.  Therapeutic for high blood pressure, infertility, insomnia and sinusitis.  Traditional texts say that Paschimottanasana increases appetite, reduces obesity and cures diseases."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_33",
+    "english_name": "Shoulder Stand",
+    "sanskrit_name": "Sālamba Sarvāṅgāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/33_r7motl.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483091/yoga-api/33_r7motl.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Stimulates the thyroid and prostate glands and abdominal organs.  Stretches the shoulders and neck.  Tones the legs and buttocks.  Improves digestion.  Helps relieve the symptoms of menopause.  Reduces fatigue and alleviates insomnia.  Therapeutic for asthma, infertility, and sinusitis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_34",
+    "english_name": "Side Plank",
+    "sanskrit_name": "Vasiṣṭhāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/34_qle5tp.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/34_qle5tp.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Stretches the shoulders, hamstrings, calves, and arches.  Strengthens the arms and legs.  Helps relieve the symptoms of menopause.  Helps prevent osteoporosis.  Improves digestion.  Relieves headache, insomnia, back pain, and fatigue.  Therapeutic for high blood pressure, asthma, flat feet, sciatica."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_40",
+    "english_name": "Side Splits",
+    "sanskrit_name": "Upaviṣṭha Koṇāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/40_dkmow6.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/40_dkmow6.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the insides and backs of the legs.  Stimulates the abdominal organs.  Strengthens the spine.  Calms the brain.  Releases groin."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_35",
+    "english_name": "Sphinx",
+    "sanskrit_name": "Sālamba Bhujaṅgāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483092/yoga-api/35_dytwvz.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483092/yoga-api/35_dytwvz.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the spine.  Stretches the chest, the lungs, the shoulders and the abdomen.  Stimulates the abdominal organs.  Opens the heart and the lungs."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_36",
+    "english_name": "Splits",
+    "sanskrit_name": "Hanumānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483092/yoga-api/36_a2z20a.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483092/yoga-api/36_a2z20a.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the thighs, hamstrings, and groin.  Stimulates the abdominal organs."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_38",
+    "english_name": "Standing Forward Bend",
+    "sanskrit_name": "Uttānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/38_yb3thk.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483093/yoga-api/38_yb3thk.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Calms the brain and helps relieve stress and mild depression.  Stimulates the liver and kidneys.  Stretches the hamstrings, calves, and hips.  Strengthens the thighs and knees.  Improves digestion.  Helps relieve the symptoms of menopause.  Reduces fatigue and anxiety.  Relieves headache and insomnia."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_41",
+    "english_name": "Tree",
+    "sanskrit_name": "Vṛkṣāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483094/yoga-api/41_veknug.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483094/yoga-api/41_veknug.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the legs, ankles, and feet.  Improves flexibility in the hips and knees.  Improves balance."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_42",
+    "english_name": "Triangle",
+    "sanskrit_name": "Trikoṇāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/42_jawxqw.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/42_jawxqw.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches and strengthens the thighs, knees, and ankles.  Stretches the hips, groin, hamstrings, calves, shoulders, chest, and spine.  Stimulates the abdominal organs.  Helps relieve stress.  Improves digestion.  Helps relieve the symptoms of menopause.  Relieves backache, especially through second trimester of pregnancy.  Therapeutic for anxiety, flat feet, infertility, neck pain, osteoporosis, and sciatica."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_43",
+    "english_name": "Upward-Facing Dog",
+    "sanskrit_name": "Ūrdhva Mukha Śvānāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/43_m3nxjk.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/43_m3nxjk.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Improves posture.  Strengthens the spine, arms, and wrists.  Stretches the chest, lungs, shoulders, and abdomen.  Firms the buttocks.  Stimulates abdominal organs.  Helps relieve mild depression, fatigue, and sciatica.  Therapeutic for asthma."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_44",
+    "english_name": "Warrior One",
+    "sanskrit_name": "Vīrabhadrāsana I",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/44_dqeayo.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/44_dqeayo.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the chest, lungs, shoulders, neck, belly and groin (psoas).  Strengthens the shoulders, arms and back muscles.  Strengthens and stretches the thighs, calves and ankles."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_46",
+    "english_name": "Warrior Three",
+    "sanskrit_name": "Vīrabhadrāsana III",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/46_lz6v7i.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/46_lz6v7i.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the ankles and legs.  Strengthens the shoulders and muscles of the back.  Tones the abdomen.  Improves balance and posture."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_45",
+    "english_name": "Warrior Two",
+    "sanskrit_name": "Vīrabhadrāsana II",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/45_ehimr1.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483096/yoga-api/45_ehimr1.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens and stretches the legs and ankles.  Stretches the groin, chest, lungs, and shoulders.  Stimulates abdominal organs.  Increases stamina.  Relieves backaches, especially through second trimester of pregnancy.  Therapeutic for carpal tunnel syndrome, flat feet, infertility, osteoporosis, and sciatica."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_47",
+    "english_name": "Wheel",
+    "sanskrit_name": "Ūrdhva Dhanurāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/47_w2jsof.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/47_w2jsof.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Strengthens the arms, wrists, legs, buttocks, abs, and spine.  Stimulates the thyroid and pituitary.  Increases energy and counteracts depression.  Therapeutic for asthma, back pain, infertility, and osteoporosis."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  },
+  {
+    "id": "pose_48",
+    "english_name": "Wild Thing",
+    "sanskrit_name": "Camatkārāsana",
+    "category": "General Yoga",
+    "difficulty_tier": "Beginner",
+    "media": {
+      "svg_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/48_unoav6.svg",
+      "png_url": "https://res.cloudinary.com/dko1be2jy/image/upload/fl_sanitize/v1676483097/yoga-api/48_unoav6.png"
+    },
+    "anatomy": {
+      "target_muscles": [],
+      "benefits": "Stretches the chest, shoulders, back, and throat.  Strengthens and opens the hips, hip flexors, and thighs."
+    },
+    "execution": {
+      "steps": [
+        "Follow the visual alignment shown in the diagram."
+      ],
+      "contraindications": []
+    }
+  }
+]
